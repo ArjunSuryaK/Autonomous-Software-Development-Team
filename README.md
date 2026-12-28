@@ -163,7 +163,3 @@ Humans stay in the loop for PR merges and final decisions. The agents handle the
 - API keys for your LLM provider (Anthropic, OpenAI, etc.)
 - GitHub access for the repos you're working on
 - Linear access (optional but recommended for ticket management)
-
-## License
-
-MIT
